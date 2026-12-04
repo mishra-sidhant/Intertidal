@@ -1,0 +1,107 @@
+Intertidal runtime notices
+
+Intertidal by Sidhant Mishra (@mishra-sidhant).
+Project: https://github.com/mishra-sidhant/Intertidal
+The accompanying LICENSE contains the MIT terms and copyright notice for
+original Intertidal contributions. When redistributing the addon or a
+substantial portion, keep that notice and the applicable upstream notices.
+
+Optional on-screen credit:
+Intertidal by Sidhant Mishra (@mishra-sidhant). Built on BeachSandbox by KanaWorks_AI and Realistic Shoreline Waves by REBOOT16 / Enrico K.
+
+BeachSandbox by KanaWorks_AI (kanaworksai-hue)
+Source: https://github.com/kanaworksai-hue/beach-sandbox/tree/c2c460772f60a008a7018667605548c72230de38
+The GPU orchestration and simulation kernels in sim/beach_sim.gd and
+sim/kernels.gd derive from this revision, including erosion and slumping.
+
+MIT License
+
+Copyright (c) 2026 kanaworksai-hue
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Realistic Shoreline Waves by REBOOT16 / Enrico K.
+Source: https://reboot16.itch.io/godot-rsw
+License as distributed with the solver revision:
+https://github.com/kanaworksai-hue/beach-sandbox/blob/c2c460772f60a008a7018667605548c72230de38/THIRD_PARTY.md
+The central-upwind water step, shore boundary and foam-source model in
+sim/kernels.gd derive from this work via BeachSandbox.
+
+MIT License
+
+Copyright (c) 2026 Reboot16 / Enrico K. www.thinknerd.de
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Hash without Sine by David Hoskins
+Source: https://www.shadertoy.com/view/4djSRW
+The hash12 function in sim/kernels.gd varies the local slumping threshold.
+
+MIT License
+
+Copyright (c) 2014 David Hoskins.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Sand scans (voluntary CC0 credit)
+Ground055S and Ground056 by Lennart Demes / ambientCG, CC0 1.0.
+https://ambientcg.com/view?id=Ground055S
+https://ambientcg.com/view?id=Ground056
+https://creativecommons.org/publicdomain/zero/1.0/
+The fine_sand and shell_bank colour and surface maps use the original colour images and repack surface channels from these scans.
+
+Research acknowledgments
+Alexander Kurganov and Guergana Petrova developed the central-upwind method
+used by the water solver (2007).
+https://math.umd.edu/~tadmor/centpack/publications/files/KT%20positive%20SW%20CMS2007-centpack.pdf
+Robert W. Sumner, James F. O'Brien and Jessica K. Hodgins authored Animating
+Sand, Mud, and Snow (1999), a design reference for the footprint model.
+https://graphics.cs.cmu.edu/?p=622
